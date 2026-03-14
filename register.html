@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Page</title>
+</head>
+<body align="center">
+    <h2>Registration Form</h2>
+    <form action="./login.html">
+        <input type="text" name="name" placeholder="Enter Name" required><br><br>
+        <input type="email" name="email" placeholder="Enter Email" required><br><br>
+        <input type="password" name="pwrd" placeholder="Enter Password" required><br><br>
+        <input type="password" name="cpwrd" placeholder="Enter Confirm Password" required><br><br>
+        <input type="number" name="num" placeholder="Enter Mobile Number" required><br><br>
+        <div>
+            <input type="radio" id="gmale" name="gender" value="male" required/>
+            <label for="gmale">Male</label>
+            <input type="radio" id="gfemale" name="gender" value="female"/>
+            <label for="gfemale">Female</label>
+        </div><br>
+        <div>
+            <label for="">Education</label><br>
+            <input type="checkbox" value="10th"/>10th
+            <input type="checkbox" value="inter"/>Inter
+            <input type="checkbox" value="diploma"/>Diploma
+            <input type="checkbox" value="btech"/>B.Tech
+        </div><br>
+        <div>
+            <select>
+                <option value="">select your city</option>
+                <option value="hyd">Hyderabad</option>
+                <option value="bang">Bangalore</option>
+                <option value="chen">Chennai</option>
+            </select><br><br>
+        </div>
+<div>
+    <textarea placeholder="Enter your address" requrired></textarea><br><br>
+</div>
+<div>
+    <label for="">Date of Birth</label><br><br>
+    <input type="date" required><br><br>
+</div><br>
+<div>
+    <labeL for="">Upload your profile picture</label><br><br>
+    <input type="file" accept="image/*">
+</div><br>
+        <input type="submit" value="Register"><p>Alraedy have an account?<a href="./login.html">Login</a></p>
+    </form>
+
+
+</body>
+</html>
